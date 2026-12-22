@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A personal portfolio showcasing education, skills, and web development projects.">
+    <title>Ravi Kishan | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header" id="home">
+        <a class="wordmark" href="#home">Ravi Kishan<span>.</span></a>
+        <nav aria-label="Main navigation">
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">Computer Science &amp; Engineering Student</p>
+                <h1>Curious mind.<br><span>Creative builder.</span></h1>
+                <p class="intro">
+                    Hi, I'm <strong>Ravi Kishan</strong>. I'm currently pursuing a
+                    B.Tech in Computer Science and Engineering and learning to
+                    bring ideas to life with code.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">View my work</a>
+                    <button class="button button-secondary" id="hello-button" type="button">Say hello</button>
+                </div>
+                <p class="hello-message" id="hello-message" aria-live="polite"></p>
+            </div>
+
+            <figure class="profile-photo">
+                <img
+                    src="IMG_20260423_0922431.jpg"
+                    alt="my pic"
+                >
+                <figcaption></figcaption>
+            </figure>
+        </section>
+
+        <section class="content-section about-section" id="about">
+            <div class="section-label">01 / About me</div>
+            <div class="section-content">
+                <h2>Always learning, always building.</h2>
+                <p>
+                    I enjoy exploring how websites work and turning what I learn
+                    into small, useful projects. I'm building my foundation in
+                    web development one practical at a time.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section education-section" id="education">
+            <div class="section-label">02 / Education</div>
+            <div class="section-content">
+                <article class="education-card">
+                    <p class="date-label">Currently pursuing</p>
+                    <h2>Bachelor of Technology</h2>
+                    <p class="degree">Computer Science and Engineering</p>
+                    <p class="school">Rungta International Skills University</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="content-section skills-section" id="skills">
+            <div class="section-label">03 / Skills</div>
+            <div class="section-content">
+                <h2>Things I'm learning</h2>
+                <ul class="skill-list">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Responsive Web Design</li>
+                    <li>Problem Solving</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="projects-section" id="projects">
+            <div class="projects-heading">
+                <div class="section-label">04 / Selected projects</div>
+                <h2>Learning by making.</h2>
+            </div>
+            <div class="project-grid">
+                <article class="project-card">
+                    <span class="project-index">PROJECT 01</span>
+                    <h3>Personal Introduction Page</h3>
+                    <p>A simple HTML page introducing myself, my education, and interests.</p>
+                    <span class="project-tech">HTML</span>
+                </article>
+                <article class="project-card">
+                    <span class="project-index">PROJECT 02</span>
+                    <h3>Student Registration Form</h3>
+                    <p>A registration form with input fields, course choices, and a student table.</p>
+                    <span class="project-tech">HTML</span>
+                </article>
+                <article class="project-card">
+                    <span class="project-index">PROJECT 03</span>
+                    <h3>Simple Calculator</h3>
+                    <p>A browser calculator for addition, subtraction, multiplication, and division.</p>
+                    <span class="project-tech">HTML · CSS · JavaScript</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <p class="eyebrow">05 / Contact</p>
+            <h2>Let's connect.</h2>
+            <p>Have a question or want to talk about a project? Send me a message.</p>
+            <a class="contact-link" href="mailto:ravi.kishan@rungta.org">ravi.kishan@rungta.org</a>
+            <p class="edit-note">ravi.kishan@rungta.org.</p>
+        </section>
+    </main>
+
+    <footer>
+        <a class="wordmark" href="#home">Ravi Kishan<span>.</span></a>
+        <p>Personal portfolio · Built with HTML, CSS, and JavaScript</p>
+    </footer>
+</body>
+</html>
